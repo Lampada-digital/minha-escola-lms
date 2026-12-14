@@ -1,0 +1,7 @@
+# MODELO: só habilite depois que o backend Laravel estiver publicado.
+# Troque o domínio abaixo pelo endereço HTTPS real do seu backend.
+[[redirects]]
+  from = "/*"
+  to = "https://SEU-BACKEND-LARAVEL.example.com/:splat"
+  status = 200
+  force = true
